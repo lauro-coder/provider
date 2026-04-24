@@ -1,0 +1,14 @@
+name: flutter_provider_app
+description: App simples com Provider
+publish_to: 'none'
+
+environment:
+  sdk: ">=2.17.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  provider: ^6.0.0
+
+flutter:
+  uses-material-design: true
